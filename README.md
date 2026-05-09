@@ -25,7 +25,7 @@ cp .env.sandbox .env.local
 
 ```bash
 VITE_EPIC_CLIENT_ID=xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-VITE_EPIC_REDIRECT_URI=https://tomnahass.github.io/epic-fhir-cbc/
+VITE_EPIC_REDIRECT_URI=https://nahata5.github.io/epic-fhir-cbc/
 ```
 
 You get this client ID from your app registration at [fhir.epic.com/Developer/Apps](https://fhir.epic.com/Developer/Apps). Use the **Non-Production Client ID**, not the production one.
@@ -39,7 +39,7 @@ In your App Orchard app registration, ensure these settings:
 | SMART on FHIR Version | R4 |
 | Grant Type | Authorization Code |
 | Application Type | Public Client (no secret) |
-| Redirect URI | `https://tomnahass.github.io/epic-fhir-cbc/` |
+| Redirect URI | `https://nahata5.github.io/epic-fhir-cbc/` |
 | Scopes | `launch openid fhirUser patient/Patient.read patient/Observation.read` |
 
 ## Testing with Epic Sandbox
@@ -52,7 +52,7 @@ In your App Orchard app registration, ensure these settings:
    - Add secret: `EPIC_CLIENT_ID` = your non-production client ID
 3. Push to `main` — GitHub Actions will build and deploy automatically
 4. Go to [fhir.epic.com](https://fhir.epic.com/) → Launch → enter your app URL:
-   `https://tomnahass.github.io/epic-fhir-cbc/`
+   `https://nahata5.github.io/epic-fhir-cbc/`
 5. Select a test patient and launch
 
 ### Option 2: Test locally
@@ -72,7 +72,7 @@ Deployment is automatic via GitHub Actions on every push to `main`.
 2. Go to repo Settings → Pages → Source: **GitHub Actions**
 3. Add the `EPIC_CLIENT_ID` secret (Settings → Secrets → Actions)
 4. Push to `main` to trigger the first deploy
-5. Site will be live at `https://tomnahass.github.io/epic-fhir-cbc/`
+5. Site will be live at `https://nahata5.github.io/epic-fhir-cbc/`
 
 ## Deploying to GitHub Enterprise (later)
 
